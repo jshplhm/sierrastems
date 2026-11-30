@@ -5,8 +5,6 @@
 - { list: "Valentine's Day", item: "Kale, Mini", unit: Stem }
 - { list: "This week", item: "Acacia Purple Feather", hide: true }
 - { list: "Valentine's Day", item: "Acacia, Flowering", price: 12 }
-- { list: "Mother's Day", item: "Berried - Dates", price: 10 }
-- { list: "Valentine's Day", item: "Berried - Dates", price: 10 }
 - { list: "This week", item: "Magnolia Tips", hide: true }
 - { list: "This week", item: "Calla Mini, White & Flame", unit: Stem }
 - { list: "This week", item: "Kale, Large", unit: Stem }
