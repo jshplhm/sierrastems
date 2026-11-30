@@ -95,7 +95,7 @@ Publishing to the web makes that tab public. Keep wholesale costs, customer data
 | qty_available | 24 | Units available. `0` shows Sold out. Order inputs can't go above it |
 | farm | Sierra Stems Farm | |
 | region | Nevada County | |
-| nevada_county | TRUE | TRUE shows the badge and exempts the stem from the minimum |
+| nevada_county | TRUE | TRUE shows the badge |
 | image_url | https://... | Optional thumbnail. Must be a public image URL |
 | active | TRUE | Only TRUE rows show on the site |
 | updated | 2026-11-20 | The latest date across active rows becomes "Last updated" |

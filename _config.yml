@@ -63,8 +63,7 @@ business:
 
 # ---- Terms (shown on Terms, Order, and the home page) ----------------------
 terms:
-  inseason_minimum: 800       # florists: in-season orders
-  offseason_minimum: 1000      # florists: off-season orders
+  florist_minimum: 500         # florists: every order
   diy_minimum: 500             # DIY weddings
   diy_transport_fee: 50
   diy_labor_pct: 15            # labor and packaging, percent of flowers
