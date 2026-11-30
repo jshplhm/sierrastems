@@ -1,0 +1,209 @@
+# Photos on the DIY list. florist: photo for a florist-list flower, by exact name.
+# guide: for a flower in Brittany's DIY guide (pattern from the start of the name), show the photo of this florist-list flower.
+# Photos are assets/images/florist/<id>.jpg. Remove a line to remove a photo.
+florist:
+  "Acacia Feather Green & Purple": "1IYi_UCG96h9GHYYqgV7R1PhPNncaeZW1"
+  "Acacia, Flowering": "1YMCp0YtfzvGQd5LJNNxYo4BueC1Q65vy"
+  "Ageratum Blue": "1vNVyZhEMQIPl2VUAyMqIYJeWPwrIWxha"
+  "Alstroemeria": "1YZfFmEy6PxFp6uma0ZBVPFvbpVeR4LJp"
+  "Alstroemeria, Green Planet": "1jdQGaCb1aC5lgglJ9y0xXtI2W7hp1djq"
+  "Amaranthus": "1K361wzjNOgugctUqv2Dj8gYikduLL3Wx"
+  "Anemones": "1VlCyAN9ZGP8SjBCXAK4oFnzeJlk-nq-F"
+  "Artichoke, Green": "1ELw7hFonu4XDya4Xx6_TcMGMO_GTssx_"
+  "Asclepia": "1tRS1Bse0xjjuPSUzB442GSMTNlZX7Vzv"
+  "Berried - Chinese Pistachio Berry & Foliage": "1NTOBRqD5BM5yufAa8ae6dZ2hqNJg0s9q"
+  "Berried - Dates": "1j0HthJGxUmY5rJANA4KuyhDabnHJB5Ng"
+  "Berried - Dates Orange": "1j0HthJGxUmY5rJANA4KuyhDabnHJB5Ng"
+  "Berried - Pepperberry Brazilian": "1wAL40Dmk7YuEH5iVNN7LgW2SpL_r9YEZ"
+  "Berried - Pepperberry Red": "1Gxe7FzvLc5n03vmCaFFrOMN4lIwffSaY"
+  "Berried - Privet": "1UAIuZevcoq0QctcHzGFhyQEiIwUaN5K0"
+  "Berried - Privet (showing some color)": "1UAIuZevcoq0QctcHzGFhyQEiIwUaN5K0"
+  "Boxwood": "1K5SBoTAFdW0ZtbzWsoJfBLu8K4ThPMoJ"
+  "Bush Ivy Green": "1fw5pkuuD0FBkj7b-BOPk9yjiAUvu_m2V"
+  "Calla Mini, White & Flame": "1G-XM6h9wsTrEMXJFc-HhbqUPuUvzCFsB"
+  "Chocolate Lace": "14Mle3ZX75nuTa_l5ZwPskyJzXaZCEANU"
+  "Cornflower": "1aydCQzmFQcJGstpt8wFd-dHIJJb6hji0"
+  "Craspedia": "1ftSjA-blHdoh5COBAckzG2yIm_W-gB76"
+  "Curly Willow Tips": "1dtLoTf28Gz2t34YRiUSh9wvo-AHs_uMf"
+  "Curly Willow, Green": "1naOP5-UW9XmUBUNT5PeyWDVSuVgFdrbV"
+  "Delphinium Bella Dark Blue & Light Blue": "1XsG-0avALgICBPKyssmbHpCjzv10qxav"
+  "Dianthus Gipsy": "1pJSo7Et7dX_vUYYQSk1YxlRbUiKzM6Z0"
+  "Dianthus Green Trick": "1fSXGBQGFMNG1Z_3ZID1jrcCSLxPzXEi7"
+  "Dusty Miller": "1q-CsxOnGXpDH6prFp0szzkmNHp1n6l09"
+  "Eriostemon Budded": "1P6EdmNj8VXsE2ObcaOYAd_RRefeOTAta"
+  "Eucalyptus, Baby Blue": "1Lc-msBSHaBwvVELdx3mmQ180Mj6FM_XX"
+  "Eucalyptus, Baby Blue (Goliath, 48-52\")": "1Lc-msBSHaBwvVELdx3mmQ180Mj6FM_XX"
+  "Eucalyptus, Parvifolia": "16I4KBs2q41BhXOGX5j8SZbdatcwEb_Cb"
+  "Eucalyptus, Seeded": "1KY5yH3Ps6oXP2Hk6DbhgmZFzWE_F03in"
+  "Eucalyptus, Seeded Cupped": "1ekbEEDXlotug3Ocr6RWKjXabAhywPr3t"
+  "Eucalyptus, Seeded Leafless": "1Yp0vhYSRtsYOheg-nNpam2cF7Z2X7uq2"
+  "Eucalyptus, Silver Dollar": "1x1j4B2g4A9L1J3cl1AILZxPfqUpkI4yr"
+  "Eucalyptus, True Blue": "1Ev88wypmdRa95O3kc9BUkwEfNcHhHsa3"
+  "Eucalyptus, Willow": "1lw6_C_aKJTwZK9vWZbDdQqFQ2M4j0kKM"
+  "Euonymus": "1ywmgVxxaL0G8qE1yu4jYRQpB7ZPFvjUh"
+  "Euphorbia Snow in the Mountain": "19SN9ZLqupIlA7ds1XzRW5lU7G-QJMd38"
+  "Fern, Fiddle Head": "1gAeelVZ-yhgipjvjRq3-XRple364fGOc"
+  "Fern, Sword": "1IC38DFz_2vENISA8k8N7nxzPnweCVZvC"
+  "Flowering Quince": "1h7dP154Xycsoc3TDj6kRFHoFx9_FBx1Q"
+  "Football Mums, Bronze": "1xes9oN2auqc5On8nJXQWIN8t2o6kd8v9"
+  "Foxglove, Digitalis": "1B9_M3yXyNY4R0bNA7ufPTnZvyDOcKQ9_"
+  "Foxglove, Illumination Pink Hot": "1QJBtueEXEpVR-DFDZDnZMTmPGCJ95wwt"
+  "Gardenia": "1lkO9I_GIyPFhlWEn49QQTk1F25er_MMA"
+  "Genestra Foliage": "1VgpXk0wO7duv4hU56HtpBqaHsm9hD1Cy"
+  "Gomphrena": "1VtsSEXLlYqrSGGSThSmswvndASPVPhwI"
+  "Grass, Broomcorn": "1LcIPYO95ebXbdykiFXuU2ccxlNJuUANq"
+  "Grass, Bunnytail": "1ye68JWilicEpEVsbvVZ8RRXjP6dPz1x3"
+  "Grass, Flat": "1s-kX7dKMwNGlMS4xHx0K5OYTGec7-jjj"
+  "Grass, Fountain (Little Bunny)": "1khtb3Epqg0lCUODbrvfbgtYAejmXQP6u"
+  "Grass, Pampas Dry": "1OEtsFURLi9pCelfdLA_vlj_yc-QFK48m"
+  "Grass, Pampas Fresh": "1yUNRPRzEjSUhFlAlEqmmzXVfiourR2oM"
+  "Grass, Sorghum": "1qlV5ivkNNTRgeKLaS82jxQx0K6Mkqhh0"
+  "Grass, Wheat": "1e250_QXK8CiUIrKe_XYSnNGHwMtzbYgj"
+  "Gypsophila (Baby's Breath)": "1dUElFETGaAzv3cdlewXQLZzbTzAIaGzP"
+  "Heather": "1j_RU4fHLTlPTPnAQGFPC7SVyKDav5a8M"
+  "Helleborus": "1BbPiD3-sHQbOVNmwc8ERgEYQprqdOwVM"
+  "Helleborus, Green": "1ttJp7KcjTeszauGhgAldzKpVjCW9sO1W"
+  "Herb - Geranium Green, Chocolate": "1i0aAP5NwkxSmKLeTetYynRmsVvT1206o"
+  "Herb - Geranium Green, Chocolate, Peppermint": "1i0aAP5NwkxSmKLeTetYynRmsVvT1206o"
+  "Honey Bracelet": "1E0HfaIEPmx5Ob3OYjBvHbqkAAksVZvMD"
+  "Ivy Bush Green": "1fw5pkuuD0FBkj7b-BOPk9yjiAUvu_m2V"
+  "Ivy Cut Green, Variegated": "18DPtwHijlVSUqaI9pAsWZtyflG-npEG8"
+  "Jasmine Vine": "1x3naujUqKP-AjqB2_4YljNuxGweVipHs"
+  "Kale, Clover": "19DyLkyQ4oF-KP2gsHCdv0PXlMb1WtjCE"
+  "Kale, Large": "1zuZ9AqTdwKqitrY79R70K7QgApHWC9pO"
+  "Kale, Mini": "1t-kdWlWWmulBjhtac5ohpihIdm7fDa27"
+  "Kangaroo Paws": "1kx5cvYFFOQOk6fl5vb-xSz6AWMT11vr8"
+  "Kiwi Vine": "1tSuLS7CXR4m2BtenOqOXjVr2JRYHqFUG"
+  "Lavender, Dry English": "1HdQ2L4hiGMqSADFASskT7UP12uVc90Pe"
+  "Lavender, English": "1KstoM18j2vqrGQFNYXwJ-A0ZEPreaq9K"
+  "Lavender, French/English": "1KstoM18j2vqrGQFNYXwJ-A0ZEPreaq9K"
+  "Lepidium / Penny Cress": "1XVYoObmreCofpX4qowIm1xuyiKSlrXK7"
+  "Lepidium, Money Crest": "1glNV581Z2z5dLIl05Nq1OLPVyYPcHn0f"
+  "Leptospermum Foliage": "1M6oA4rrmj-EvqOr8yf9Pb8GKgb85mQ3Y"
+  "Leucadendron, Safari Sunset": "1STMrTmIkkXBHOoYVLYp6hu0e3bVAr7sz"
+  "Lily Asiatics": "1M5PSLiMvClbEIYAUPSpxO-pmhJWJkObN"
+  "Limonium Hybrid": "1MpG04em0KpIcnCL40kOnODtbc7VQ5Fxx"
+  "Liquid Amber": "1X-qgth7RLGosnpxoEIi0e2tN1ZIri_Go"
+  "Lisianthus": "1tFc2B8ElLFU11jcp36jzksMhpBBD45Zm"
+  "Luma": "1fpEsRPgnExEH1HIjVBq47_m_FD9ZrC3p"
+  "Luma (Goliath, 48-52\")": "1qeWp8ukWw-hzU8gPoZNqC4--EcVpk-zy"
+  "Magnolia": "1Hzz8OCdv5iZsHiZJN-ESC17yvWBQzilH"
+  "Magnolia Tips": "18B8C1q7z44bDYN7CDKZQKII3yfMRNpqh"
+  "Marigold, French Payaso": "115SbQXr4dflg1sFVc-fjgG16THiCjYf3"
+  "Marigold, Orange & Yellow": "18KJEtE0vZqgvFn3OaIDbhAW3s1avCaqu"
+  "Mint": "1HxkSlHiKWSO5wWMUJk6WGlkb-F7kt-Db"
+  "Myrtle": "1CAI1BALjQM42EITiQXlqtw0I-y3d5sdX"
+  "Myrtle, Mini": "1YzEX-dhuduSaa5ypUTJPayvcNeV-jZzP"
+  "Narcissus Cheerfulness": "1vYcBcsU-sVVaFa0Z86t8yu0uI4F9liA2"
+  "Olive": "1aLKpsNPtD_b_SGCji4annAhETO9oWzuJ"
+  "Olive Branches (Goliath, 48-52\")": "1teHL5s0seBzQks0e84bM7HDpTqE6ICFu"
+  "Orlaya": "1s_AKmEmx-d9ALiW9KN0bVREj-WJm_n80"
+  "Paper Daisy, Pink & White": "1RzJPcUXQTVsep1WYQSZkSry51nC_1-LA"
+  "Passion Vine": "1i7PXKuS1UUqCqFgGXcoXUTHSppyAUoCo"
+  "Passion Vine - 24hr Prior Notice": "1i7PXKuS1UUqCqFgGXcoXUTHSppyAUoCo"
+  "Peruvian Apple": "12wssZgIQlPJcZcgNOWyvU4lolZ9qeMIQ"
+  "Pine Aussi": "18jhP7pvOxF9c_Hlb60YDvFAi4gkAUPKC"
+  "Pittosporum, Green & Variegated": "1lenclwr96ihb8-n6Bvu9sSGrac-sJK65"
+  "Pods, Eucalyptus Silver Bells": "1b6ja1B-m4nYXe-9oBv7K8hwdSomiKwsr"
+  "Pods, Okra": "1bj6Vom6sbPiaTCBbpoYyjTnEzYEnmUXV"
+  "Pods, Pincushion": "1PXf0Y3jtI7fPlsUvLGRWpERMd16CGQiM"
+  "Pods, Scabiosa": "11AjLMT2cqERcBRVBMHPxPWB-FHx1SYOB"
+  "Poppies": "14OM87C677lzY-rSUD_HVz2hj3D6nNDVq"
+  "Poppies Icelandic": "1x95o72LFtBMetMWjw6w9lPROUnNhSCuy"
+  "Protea, Pink Ice": "1x5xfZYpQDe-q4aWoqLUg4PxC_yqGSues"
+  "Pumpkin Tree": "1XKlRSLlKoJlVGcdnsMdS9U3wXHuKkNrG"
+  "Pussy Willow, Wild Med": "1T7nuiyUe9n-t4wp9CJvjt4aXuxpHgv7m"
+  "Queen Anne's lace": "1q_cyK-bgqKk5qD8OZQzymzGut55MU4Aw"
+  "Ranunculus": "1hSCok2FhU-4FT90bf3EJDZp73Pq0Z6xp"
+  "Ribbon Bush": "13-Ksgv6K5IIVPGJOJIR1cVviBTZzDYm3"
+  "Riceflower": "1biQs9ctwcZgUaPPQTM_Wl2gOcvwZaJ2K"
+  "Riceflower, Pink": "1biQs9ctwcZgUaPPQTM_Wl2gOcvwZaJ2K"
+  "Rosemary": "1SLCeDrKViAMjTuGDJv37pYkNbCeR5KCT"
+  "Ruscus Israel": "15YE7KruygB-yn-96bawwHZ0OSHTyH45K"
+  "Salal Tips": "14rAGwRxVAeR9zd3d7lCG0DtMR8sdpSw5"
+  "Saxicola": "1PbWuXyrh3GxtIHNqcYhjxWlcNSWjZdC_"
+  "Scabiosa Caucasica": "1MlrLlZQuETrjTzMHZcbEkUVWJKqyQ3qw"
+  "Scabiosa, Scoop": "1lBwWgFoYDW3YNEWAJMtsfGaxqfVycFs5"
+  "Smilax": "1KWtbISPrURiTcP4Jh_0W1a0qHeCeGuyH"
+  "Snapdragon": "1fRkta8r0uENONEoLWWZ-y1IoFTqak-L6"
+  "Statice, Tissue Culture": "1uRp9_rlmf4QiuzmRhW-mBmr2rfqp2zRw"
+  "Strawflower": "1wN5760ZSECZ-RsPnz4ai8GJRSDG9VqJC"
+  "Sumac": "1xtUhj9F3mD0lqbPaGWwc5aOW6AxVKMVv"
+  "Sunflower, Yellow Black Center": "14M0wC0Vsw7vUM5sRJhJiocEiz5p2tX2i"
+  "Tulips": "1obxPm7VJeHlRmlqOoG-SYFyez8qkF_6g"
+  "Tweedia": "1nrMsE9nZpK5FPeYBphpHu2KXA2yeAyt-"
+  "Veronica": "1WiCqWgQg3tcqarzdB3zTpi0_v0c2nsWr"
+  "Viburnum, 24\"": "1gM0SgEusqKpaOpXP_XXWlS_4VyUlSdZh"
+  "Viburnum, 30\"": "1gM0SgEusqKpaOpXP_XXWlS_4VyUlSdZh"
+  "Viburnum, 36\"": "1gM0SgEusqKpaOpXP_XXWlS_4VyUlSdZh"
+  "Waxflower": "1QHYnr1BrgCxvlGOcCMc1-ugTs-0-pSXm"
+  "Wooly Bush": "1OsVcGJ3hU0VZdL44sZa7bdjodWRgeaVQ"
+guide:
+  - { item: "Alstromeria", photo: "Alstroemeria" }
+  - { item: "Amaranthus", photo: "Amaranthus" }
+  - { item: "Asclepias", photo: "Asclepia" }
+  - { item: "Anemone - Local", photo: "Anemones" }
+  - { item: "Ageratum", photo: "Ageratum Blue" }
+  - { item: "Babies Breath - (Million|Xil)", photo: "Gypsophila (Baby's Breath)" }
+  - { item: "Broomcorn", photo: "Grass, Broomcorn" }
+  - { item: "Bunnytail", photo: "Grass, Bunnytail" }
+  - { item: "Callas - Mini$", photo: "Calla Mini, White & Flame" }
+  - { item: "Cornflower", photo: "Cornflower" }
+  - { item: "Crespedia", photo: "Craspedia" }
+  - { item: "Belladonna", photo: "Delphinium Bella Dark Blue & Light Blue" }
+  - { item: "Dusty Miller", photo: "Dusty Miller" }
+  - { item: "Fountain Grass$", photo: "Grass, Fountain (Little Bunny)" }
+  - { item: "Foxglove", photo: "Foxglove, Digitalis" }
+  - { item: "Gardenias", photo: "Gardenia" }
+  - { item: "Gomphrena", photo: "Gomphrena" }
+  - { item: "Green trick", photo: "Dianthus Green Trick" }
+  - { item: "Heather - Pink", photo: "Heather" }
+  - { item: "Helleborus", photo: "Helleborus" }
+  - { item: "Kangaroo Paw", photo: "Kangaroo Paws" }
+  - { item: "Lavender - Fresh", photo: "Lavender, French/English" }
+  - { item: "Lilies - Asiatic", photo: "Lily Asiatics" }
+  - { item: "Lisianthus", photo: "Lisianthus" }
+  - { item: "Marigolds - French", photo: "Marigold, French Payaso" }
+  - { item: "Marigolds$", photo: "Marigold, Orange & Yellow" }
+  - { item: "Mint$", photo: "Mint" }
+  - { item: "Misty - Local", photo: "Limonium Hybrid" }
+  - { item: "Orlaya", photo: "Orlaya" }
+  - { item: "Paper Daisies", photo: "Paper Daisy, Pink & White" }
+  - { item: "Pennycress", photo: "Lepidium / Penny Cress" }
+  - { item: "Protea - Pink Ice", photo: "Protea, Pink Ice" }
+  - { item: "Q\\.A\\.L\\. - Chocolate", photo: "Chocolate Lace" }
+  - { item: "Queen Anns", photo: "Queen Anne's lace" }
+  - { item: "Ranunculus - Local", photo: "Ranunculus" }
+  - { item: "Riceflower", photo: "Riceflower" }
+  - { item: "Rosemary", photo: "Rosemary" }
+  - { item: "Safari Sunset", photo: "Leucadendron, Safari Sunset" }
+  - { item: "Scabiosa Pods", photo: "Pods, Scabiosa" }
+  - { item: "Scabiosa( \\(sale\\))?$", photo: "Scabiosa Caucasica" }
+  - { item: "Snapdragons", photo: "Snapdragon" }
+  - { item: "Statice - Tissue", photo: "Statice, Tissue Culture" }
+  - { item: "Strawflower", photo: "Strawflower" }
+  - { item: "Sunflower( - Standard.*)?$", photo: "Sunflower, Yellow Black Center" }
+  - { item: "Tulips$", photo: "Tulips" }
+  - { item: "Tweedia", photo: "Tweedia" }
+  - { item: "Veronica", photo: "Veronica" }
+  - { item: "Viburnum", photo: "Viburnum, 24\"" }
+  - { item: "Waxflower", photo: "Waxflower" }
+  - { item: "Wheat$", photo: "Grass, Wheat" }
+  - { item: "Acacia - Feather", photo: "Acacia Feather Green & Purple" }
+  - { item: "Boxwood", photo: "Boxwood" }
+  - { item: "Curly Willow - Tall", photo: "Curly Willow, Green" }
+  - { item: "Curly Willow - Tips", photo: "Curly Willow Tips" }
+  - { item: "Euc Baby", photo: "Eucalyptus, Baby Blue" }
+  - { item: "Euc Parvifolia", photo: "Eucalyptus, Parvifolia" }
+  - { item: "Euc Seeded", photo: "Eucalyptus, Seeded" }
+  - { item: "Euc Silver Dollar", photo: "Eucalyptus, Silver Dollar" }
+  - { item: "Euonymus", photo: "Euonymus" }
+  - { item: "Magnolia", photo: "Magnolia" }
+  - { item: "Myrtle$", photo: "Myrtle" }
+  - { item: "Myrtle - Mini", photo: "Myrtle, Mini" }
+  - { item: "Olive", photo: "Olive" }
+  - { item: "Pitt Varigated", photo: "Pittosporum, Green & Variegated" }
+  - { item: "Pussy Willow", photo: "Pussy Willow, Wild Med" }
+  - { item: "Ruscus - Israeli$", photo: "Ruscus Israel" }
+  - { item: "Salal - Tips", photo: "Salal Tips" }
+  - { item: "Sword Fern", photo: "Fern, Sword" }

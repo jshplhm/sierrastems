@@ -29,7 +29,9 @@
     var q = line ? line.qty : 0;
     var label = esc(i.name);
     return '<li class="stem-row' + (q ? ' in-order' : '') + '" data-id="' + esc(i.id) + '">' +
-      '<span class="c-name"><strong>' + esc(i.name) + '</strong></span>' +
+      '<span class="c-name"><strong>' + esc(i.name) + '</strong>' +
+        (i.ca_grown ? ' <span class="badge">CA grown</span>' : '') +
+        (i.image ? ' <button type="button" class="photo-btn" aria-expanded="false" aria-label="Photo of ' + label + '" data-photo>Photo</button>' : '') + '</span>' +
       '<span class="c-meta"><span class="c-unit">' + esc(i.unit) + '</span></span>' +
       '<span class="c-price">' + SS.money(i.price) + '<small>/' + (/^per\s+/i.test(i.unit) ? esc(i.unit.replace(/^per\s+/i, '').toLowerCase()) : (/^case/i.test(i.unit) ? 'case' : (i.unit === '1 stem' ? 'stem' : 'bunch'))) + '</small></span>' +
       '<span class="c-qty"><span class="qty">' +
@@ -37,13 +39,14 @@
         '<input type="number" inputmode="numeric" min="0" step="1" value="' + (q || '') + '" placeholder="0" aria-label="Bunches of ' + label + '">' +
         '<button type="button" class="qty-btn" data-step="1" aria-label="One more bunch of ' + label + '">+</button>' +
       '</span></span>' +
+      (i.image ? '<div class="c-photo" hidden><img alt="' + label + '" data-src="' + esc(i.image) + '" decoding="async"></div>' : '') +
     '</li>';
   }
 
   function matches(i) {
     if (state.group && i.group !== state.group) return false;
     if (state.q) {
-      var hay = (i.name + ' ' + i.group).toLowerCase();
+      var hay = (i.name + ' ' + i.group + (i.ca_grown ? ' CA grown' : '')).toLowerCase();
       var words = state.q.split(/\s+/);
       for (var w = 0; w < words.length; w++) if (words[w] && hay.indexOf(words[w]) === -1) return false;
     }
@@ -155,6 +158,16 @@
     render();
   });
   list.addEventListener('click', function (e) {
+    var pb = e.target.closest('[data-photo]');
+    if (pb) {
+      var box = pb.closest('.stem-row').querySelector('.c-photo');
+      var open = pb.getAttribute('aria-expanded') !== 'true';
+      var im = box.querySelector('img');
+      if (open && !im.getAttribute('src')) im.src = im.dataset.src;
+      box.hidden = !open;
+      pb.setAttribute('aria-expanded', String(open));
+      return;
+    }
     var b = e.target.closest('.qty-btn');
     if (!b) return;
     var row = b.closest('.stem-row');

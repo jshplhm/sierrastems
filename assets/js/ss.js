@@ -370,6 +370,10 @@
   }
   /* Florist-list flowers on the DIY list (_data/diy_florist.yml). */
   function starts(pattern, name) { return new RegExp('^(?:' + pattern + ')', 'i').test(name); }
+  function photoUrl(name) {
+    var id = ((C.diyPhotos || {}).florist || {})[name];
+    return id ? C.floristImg + id + '.jpg' : '';
+  }
   function addFlorist(data, florist, month) {
     var F = C.diyFlorist || {}, mult = Number(C.diy.floristMultiple) || 0, added = 0;
     var guide = data.items.slice();
@@ -387,8 +391,17 @@
       var green = (F.greens || []).some(function (p) { return starts(p, f.name); });
       var item = normalizeDiy({ category: green ? 'Greens' : 'Flowers', item: f.name, bunch: bunch, price: round2(f.price * mult) }, month);
       item.id += '--f';
+      item.ca_grown = /^(Monterey|Santa Cruz|Sonoma|Yolo|Nevada) County/i.test(f.region);
+      item.image = photoUrl(f.name);
       data.items.push(item);
       added++;
+    });
+    guide.forEach(function (g) {
+      ((C.diyPhotos || {}).guide || []).some(function (p) {
+        if (!starts(p.item, g.name)) return false;
+        g.image = photoUrl(p.photo);
+        return true;
+      });
     });
     data.lastYear = added > 0;
     if (added) {
