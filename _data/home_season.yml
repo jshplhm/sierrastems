@@ -2,7 +2,7 @@
 # photo: an id from assets/images/florist/ shows a Photo button; leave it off for no button.
 - { name: Euphorbia, variety: Snow on the Mountain, source: Monterey County, photo: "19SN9ZLqupIlA7ds1XzRW5lU7G-QJMd38" }
 - { name: Tweedia, variety: Blue and white, source: Monterey County, photo: "1nrMsE9nZpK5FPeYBphpHu2KXA2yeAyt-" }
-- { name: Agonis, variety: Burgundy, source: Monterey County }
+- { name: Alstroemeria, variety: Green Planet, source: Monterey County, photo: "1jdQGaCb1aC5lgglJ9y0xXtI2W7hp1djq" }
 - { name: Lisianthus, variety: "White, brown, pink, butter yellow", source: Monterey County, photo: "1tFc2B8ElLFU11jcp36jzksMhpBBD45Zm" }
 - { name: Poppies, variety: "Icelandic, orange, white, yellow", source: Monterey County, photo: "1x95o72LFtBMetMWjw6w9lPROUnNhSCuy" }
 - { name: Aussie Pine, variety: "", source: Monterey County, photo: "18jhP7pvOxF9c_Hlb60YDvFAi4gkAUPKC" }
