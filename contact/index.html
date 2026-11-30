@@ -3,6 +3,8 @@ title: Contact Sierra Stems
 description: Contact Sierra Stems, wholesale flowers for the Sierras, serving florists and DIY weddings in Sacramento, Lake Tahoe, Truckee, and Nevada County.
 permalink: /contact/
 body_class: page-contact
+scripts:
+  - contact.js
 ---
 {%- assign b = site.business -%}
 <section class="page-head wrap">
@@ -12,6 +14,48 @@ body_class: page-contact
 </section>
 
 <div class="wrap contact-grid">
+  <div class="contact-main">
+  {%- if site.order_endpoint != "" %}
+  <form class="contact-form" data-contact-form novalidate>
+    <div class="field">
+      <label for="c-name">Name <span class="req">Required</span></label>
+      <input id="c-name" name="name" type="text" autocomplete="name" required>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="c-email">Email</label>
+        <input id="c-email" name="email" type="email" autocomplete="email" inputmode="email">
+      </div>
+      <div class="field">
+        <label for="c-phone">Phone</label>
+        <input id="c-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+      </div>
+    </div>
+    <p class="hint">Email or phone so we can reply.</p>
+    <fieldset class="field contact-kind">
+      <legend>I am a</legend>
+      <div class="chips">
+        <label class="chip"><input type="radio" name="kind" value="Florist or designer"><span>Florist or designer</span></label>
+        <label class="chip"><input type="radio" name="kind" value="DIY couple"><span>DIY couple</span></label>
+        <label class="chip"><input type="radio" name="kind" value="Something else"><span>Something else</span></label>
+      </div>
+    </fieldset>
+    <div class="field">
+      <label for="c-message">Message <span class="req">Required</span></label>
+      <textarea id="c-message" name="message" rows="5" required></textarea>
+    </div>
+    <div class="hp" aria-hidden="true">
+      <label for="c-website">Website</label>
+      <input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <p class="form-error" data-form-error role="alert" hidden></p>
+    <button class="btn btn-primary" type="submit" data-submit>Send message</button>
+  </form>
+  <div class="contact-sent" data-contact-sent hidden tabindex="-1" aria-live="polite">
+    <h2 class="h-section">Thank you. We have your message.</h2>
+    <p data-sent-text></p>
+  </div>
+  {%- endif %}
   <dl class="def contact-def">
     {%- unless b.email contains "[" %}<div><dt>Email</dt><dd><a href="mailto:{{ b.email }}">{{ b.email }}</a></dd></div>{% endunless %}
     {%- unless b.phone contains "[" %}<div><dt>Phone</dt><dd><a href="tel:{{ b.phone | remove: ' ' | remove: '(' | remove: ')' | remove: '-' }}">{{ b.phone }}</a></dd></div>{% endunless %}
@@ -19,6 +63,7 @@ body_class: page-contact
     <div><dt>Studio</dt><dd>{{ b.city }}, {{ b.state }}. Pickup details come with your order confirmation.</dd></div>
     <div><dt>Service area</dt><dd>{{ b.service_area | array_to_sentence_string }}</dd></div>
   </dl>
+  </div>
   <div class="contact-media">{% include photo.html slot="cooler" sizes="(min-width: 960px) 40vw, 100vw" %}</div>
 </div>
 

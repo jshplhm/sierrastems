@@ -24,6 +24,8 @@ function doPost(e) {
     // Honeypot: bots fill the hidden "website" field. Pretend it worked.
     if (data.website) return json_({ ok: true, id: '' });
 
+    if (data.type === 'contact') return contact_(data);
+
     var business = clean_(data.business, 200);
     if (!business) return json_({ ok: false, error: 'Business name is required.' });
     if (!clean_(data.email, 200) && !clean_(data.phone, 50)) {
@@ -90,6 +92,33 @@ function doPost(e) {
   } finally {
     try { lock.releaseLock(); } catch (e2) {}
   }
+}
+
+// Contact form (/contact/): one row in the "Messages" sheet and one email.
+function contact_(data) {
+  var m = {
+    name: clean_(data.name, 200), email: clean_(data.email, 200), phone: clean_(data.phone, 50),
+    kind: clean_(data.kind, 60), message: clean_(data.message, 4000)
+  };
+  if (!m.name || !m.message) return json_({ ok: false, error: 'Name and message are required.' });
+  if (!m.email && !m.phone) return json_({ ok: false, error: 'Email or phone is required.' });
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sh = ss.getSheetByName('Messages');
+  if (!sh) {
+    sh = ss.insertSheet('Messages');
+    sh.appendRow(['Timestamp', 'Name', 'I am a', 'Email', 'Phone', 'Message']);
+    sh.setFrozenRows(1);
+    sh.getRange(1, 1, 1, 6).setFontWeight('bold');
+  }
+  sh.appendRow([new Date(), m.name, m.kind, m.email, m.phone, m.message].map(safeCell_));
+  if (ORDER_EMAIL && ORDER_EMAIL.indexOf('[') !== 0) {
+    var opts = { name: 'Sierra Stems Website' };
+    if (/^[^\s@,;<>]+@[^\s@,;<>]+$/.test(m.email)) opts.replyTo = m.email;
+    MailApp.sendEmail(ORDER_EMAIL, 'Website message: ' + m.name.replace(/\s+/g, ' ') + (m.kind ? ' (' + m.kind + ')' : ''),
+      'Name: ' + m.name + (m.kind ? '\nI am a: ' + m.kind : '') + (m.email ? '\nEmail: ' + m.email : '') +
+      (m.phone ? '\nPhone: ' + m.phone : '') + '\n\n' + m.message, opts);
+  }
+  return json_({ ok: true });
 }
 
 // Visiting the web app URL in a browser shows this. Handy to confirm it is live.

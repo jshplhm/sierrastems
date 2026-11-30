@@ -403,6 +403,14 @@ body.has-order-bar .site-footer { padding-bottom: calc(64px + 32px); }
 .def dd { margin: 0; color: var(--muted); }
 @media (min-width: 700px) { .def div { grid-template-columns: 220px 1fr; gap: 24px; } }
 .contact-grid { display: grid; gap: 32px; padding-bottom: 24px; }
+.contact-form { max-width: 560px; margin-bottom: 40px; }
+.contact-sent { max-width: 34em; margin-bottom: 40px; }
+.contact-sent:focus { outline: none; }
+.contact-kind .chips { flex-wrap: wrap; margin: 0; padding: 0; overflow: visible; }
+.field.contact-kind .chip { display: inline-flex; align-items: center; margin: 0; padding: 0 14px; font-size: .875rem; font-weight: 400; position: relative; }
+.contact-kind .chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.contact-kind .chip:has(input:checked) { background: var(--green); border-color: var(--green); color: var(--bg); }
+.contact-kind .chip:has(input:focus-visible) { box-shadow: 0 0 0 3px var(--green-soft); }
 .contact-def dd { color: var(--ink); }
 .contact-media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 @media (min-width: 960px) { .contact-grid { grid-template-columns: 1.3fr 1fr; gap: 80px; align-items: start; } }
