@@ -4,6 +4,8 @@ seo:
   name: Sierra Stems
 description: Wholesale flowers for the Sierras. Local stems in season for florists in Lake Tahoe, Truckee, Nevada County, and Sacramento, and flowers by the bunch for DIY weddings.
 body_class: home
+scripts:
+  - home-photos.js
 preload_hero: true
 ---
 {%- assign t = site.terms -%}
@@ -65,8 +67,13 @@ preload_hero: true
       <li class="preview-card"><a href="{{ '/availability/' | relative_url }}">
         <span class="pc-name">{{ i.name }}</span>
         <span class="pc-variety">{{ i.variety }}</span>
-        <span class="pc-source">{{ i.source }}</span>
-      </a></li>
+      </a>
+        <div class="pc-bottom"><span class="pc-source">{{ i.source }}</span>
+          {%- if i.photo %}<button type="button" class="photo-btn" aria-expanded="false" aria-label="Photo of {{ i.name }}" data-home-photo>Photo</button>{% endif %}</div>
+        {%- if i.photo %}
+        <div class="c-photo" hidden><img alt="{{ i.name }}, {{ i.variety }}" data-src="{{ '/assets/images/florist/' | append: i.photo | append: '.jpg' | relative_url }}" decoding="async"></div>
+        {%- endif %}
+      </li>
       {%- endfor %}
     </ul>
     <p class="section-cta"><a class="btn btn-primary" href="{{ '/availability/' | relative_url }}">See the full list</a></p>

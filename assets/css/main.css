@@ -170,8 +170,15 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .pc-foot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: .875rem; }
 .pc-foot strong { font-weight: 600; font-size: 1rem; }
 .pc-source { font-size: .78rem; color: var(--muted); }
-.season-grid .preview-card a { display: flex; flex-direction: column; }
-.season-grid .pc-source { margin-top: auto; padding-top: 14px; }
+.season-grid:has([aria-expanded="true"]) { align-items: start; }
+.season-grid .preview-card { position: relative; display: flex; flex-direction: column; padding: 18px 18px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); transition: border-color .2s var(--ease); }
+.season-grid .preview-card:hover { border-color: var(--green); }
+.season-grid .preview-card a { display: flex; flex-direction: column; height: auto; padding: 0; border: 0; background: none; }
+.season-grid .preview-card a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r); }
+.season-grid .pc-bottom { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin-top: auto; padding-top: 12px; }
+.season-grid .photo-btn { position: relative; z-index: 1; min-height: 32px; padding: 4px 12px; }
+.season-grid .c-photo { position: relative; z-index: 1; padding: 12px 0 2px; }
+.season-grid .c-photo img { width: 100%; max-width: none; max-height: none; aspect-ratio: 1; object-fit: cover; }
 
 .skeleton { list-style: none; height: 150px; border-radius: var(--r); background: linear-gradient(90deg, var(--surface) 0%, #f1ece3 50%, var(--surface) 100%); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; border: 1px solid var(--line); }
 .skeleton span { display: none; }

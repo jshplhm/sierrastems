@@ -1,7 +1,8 @@
-# The six stems on the home page under "On the list this season". Edit freely; variety is optional.
-- { name: Euphorbia, variety: Snow on the Mountain, source: Monterey County }
-- { name: Tweedia, variety: Blue and white, source: Monterey County }
+# The six stems on the home page under "On the list this week". Edit freely; variety is optional.
+# photo: an id from assets/images/florist/ shows a Photo button; leave it off for no button.
+- { name: Euphorbia, variety: Snow on the Mountain, source: Monterey County, photo: "19SN9ZLqupIlA7ds1XzRW5lU7G-QJMd38" }
+- { name: Tweedia, variety: Blue and white, source: Monterey County, photo: "1nrMsE9nZpK5FPeYBphpHu2KXA2yeAyt-" }
 - { name: Agonis, variety: Burgundy, source: Monterey County }
-- { name: Lisianthus, variety: "White, brown, pink, butter yellow", source: Monterey County }
-- { name: Poppies, variety: "Icelandic, orange, white, yellow", source: Monterey County }
+- { name: Lisianthus, variety: "White, brown, pink, butter yellow", source: Monterey County, photo: "1tFc2B8ElLFU11jcp36jzksMhpBBD45Zm" }
+- { name: Poppies, variety: "Icelandic, orange, white, yellow", source: Monterey County, photo: "1x95o72LFtBMetMWjw6w9lPROUnNhSCuy" }
 - { name: Celosia, variety: Coxcomb red, source: Monterey County }
