@@ -41,6 +41,7 @@ body_class: page-terms
     <dl class="def">
       {%- unless t.cutoff contains "[" %}<div><dt>Cutoff</dt><dd>{{ t.cutoff }}</dd></div>{% endunless %}
       <div><dt>Confirmation</dt><dd>An order sent through the site is a request. We confirm flowers, quantities, fulfillment, and your total by email or phone. The order is final once confirmed.</dd></div>
+      <div><dt>Pickup</dt><dd>Orders are available for pickup on Wednesdays.</dd></div>
       {%- unless t.payment contains "[" %}<div><dt>Payment</dt><dd>{{ t.payment }}</dd></div>{% endunless %}
     </dl>
   </section>
