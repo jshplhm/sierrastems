@@ -206,6 +206,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .tool-head { padding: 28px 0 14px; }
 .tool-head .h-page { font-size: clamp(2.2rem, 7vw, 3.2rem); }
 .tool-head .updated { margin-top: 4px; font-size: .9rem; color: var(--ink); }
+.guide-note.tool-note { margin-bottom: 16px; }
 .tool-note { font-size: .85rem; color: var(--muted); margin: 8px 0 0; max-width: 48em; }
 
 .filters-bar { position: sticky; top: var(--header-h); z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line); }
@@ -457,6 +458,7 @@ body.has-order-bar .site-footer { padding-bottom: calc(64px + 32px); }
 @media (min-width: 1000px) {
   .diy-table .stem-header, .diy-table .stem-row { grid-template-columns: minmax(220px, 3fr) minmax(120px, 1fr) 120px 128px; grid-template-areas: none; }
   .diy-table .stem-header span:nth-child(3) { text-align: right; }
+  .stem-table.diy-table:not(.has-images) .stem-header > span:first-child { display: inline; }
   .diy-table .c-unit { color: var(--muted); }
 }
 
