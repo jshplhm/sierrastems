@@ -360,13 +360,49 @@
     else if (/^per\b/i.test(bunch)) unit = bunch;
     else if (/^(\d+)\s*bu\b/i.test(bunch)) unit = 'Case of ' + bunch.match(/^\d+/)[0] + ' bunches';
     else if (/^1$/.test(bunch)) unit = '1 stem';
-    else if (/^[\d\s-]+$/.test(bunch)) unit = bunch.replace(/\s+/g, '') + ' stems';
+    else if (/^[\d\s-]+\+?$/.test(bunch)) unit = bunch.replace(/\s+/g, '') + ' stems';
     else unit = bunch || 'Bunch';
     return {
       id: slug([month, category, item, bunch].join(' ')),
       list: 'diy', month: month, group: group, name: name, unit: unit,
       price: Number(r.price) || 0, nevada_county: false
     };
+  }
+  /* Florist-list flowers on the DIY list (_data/diy_florist.yml). */
+  function starts(pattern, name) { return new RegExp('^(?:' + pattern + ')', 'i').test(name); }
+  function addFlorist(data, florist, month) {
+    var F = C.diyFlorist || {}, mult = Number(C.diy.floristMultiple) || 0, added = 0;
+    var guide = data.items.slice();
+    if (!guide.length || !mult) return data;
+    florist.forEach(function (f) {
+      if (!(f.price > 0)) return;
+      var dup = (F.hide || []).some(function (p) { return starts(p, f.name); }) ||
+        (F.same_as || []).some(function (s) {
+          return starts(s.item, f.name) && guide.some(function (g) { return starts(s.diy, g.name); });
+        });
+      if (dup) return;
+      var bunch = 'GB';
+      if (/^stem$/i.test(f.unit)) bunch = '1';
+      else (F.stems || []).some(function (s) { if (starts(s.item, f.name)) { bunch = s.bunch; return true; } return false; });
+      var green = (F.greens || []).some(function (p) { return starts(p, f.name); });
+      var item = normalizeDiy({ category: green ? 'Greens' : 'Flowers', item: f.name, bunch: bunch, price: round2(f.price * mult) }, month);
+      item.id += '--f';
+      data.items.push(item);
+      added++;
+    });
+    data.lastYear = added > 0;
+    if (added) {
+      var order = [];
+      data.items.forEach(function (i) { if (order.indexOf(i.group) === -1) order.push(i.group); });
+      var pos = data.items.map(function (i, n) { return { i: i, n: n }; });
+      pos.sort(function (a, b) {
+        if (a.i.group !== b.i.group) return order.indexOf(a.i.group) - order.indexOf(b.i.group);
+        if (a.i.group === 'Flowers' || a.i.group === 'Greens') return a.i.name.localeCompare(b.i.name, 'en', { sensitivity: 'base' }) || a.n - b.n;
+        return a.n - b.n;
+      });
+      data.items = pos.map(function (p) { return p.i; });
+    }
+    return data;
   }
   var diyCache = {};
   /* Only months listed in _data/diy_months.yml exist on the site. Each reads Brittany's sheet
@@ -395,11 +431,15 @@
           return { month: month, items: parsed.items, note: parsed.note, source: 'live', error: null };
         });
     }
+    /* The florist list for the month loads alongside; if it fails, the guide still shows. */
+    var florist = !Number(C.diy.floristMultiple) || !floristEntry(month) ? Promise.resolve([]) :
+      loadAvailability(month).then(function (d) { return d.items; }, function () { return []; });
     diyCache[month] = live
       .catch(function (err) {
         if (url && window.console) console.warn('[Sierra Stems] Live DIY list for ' + month + ' did not load, using the saved copy:', err);
         return loadSavedDiy(month);
       })
+      .then(function (data) { return florist.then(function (f) { return addFlorist(data, f, month); }); })
       .catch(function (err) {
         delete diyCache[month];
         return { month: month, items: [], note: '', source: 'missing', error: err };

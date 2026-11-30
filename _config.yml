@@ -66,6 +66,7 @@ terms:
   florist_minimum: 500         # florists: every order
   diy_minimum: 500             # DIY weddings
   diy_transport_fee: 50
+  diy_florist_multiple: 3      # florist-list flowers on the DIY list: florist price times this
   diy_labor_pct: 15            # labor and packaging, percent of flowers
   cutoff: "[DAY/TIME]"
   payment: "[TERMS]"

@@ -1,0 +1,136 @@
+# The DIY list also shows flowers from that month's florist list, at the florist price times
+# terms.diy_florist_multiple (_config.yml). Flowers already in Brittany's DIY guide are left out.
+# All patterns match from the START of the florist item name, ignoring case.
+# same_as: skip the florist item when that month's DIY guide has an item starting with `diy`.
+# hide: never show. greens: goes under Greens (everything else under Flowers).
+# stems: stems per bunch (anything not listed is a grower bunch).
+greens:
+  - "Acacia|Berried|Boxwood|Bush Ivy|Cherry Foliage|Curly Willow|Eucalyptus|Euonymus|Fern|Flax|Genestra Foliage|Germander|Grevillea|Herb|Holly|Honey Bracelet|Ivy|Jasmine Vine|Kiwi|Leptospermum|Liquid Amber|Luma|Magnolia|Myrtle|Olive|Passion Vine|Pine|Pittosporum|Pussy Willow|Ribbon Bush|Ruscus|Salal|Sumac|Tree of Heaven|Wooly Bush|Xmas"
+hide: []
+stems:
+  - { item: "Agapanthus", bunch: "GB" }
+  - { item: "Alstroemeria, Green Planet", bunch: "5" }
+  - { item: "Alstroemeria", bunch: "10" }
+  - { item: "Ammi|Queen Anne|Cornflower|Cosmos|Dahlias|Daisy|Delphinium Bella|Dianthus|Iris|Orlaya|Poppies Icelandic|Scabiosa|Snapdragon|Yarrow Cottage|Dusty Miller|Rosemary", bunch: "10" }
+  - { item: "Berried - Viburnum|Grass, Pampas Dry|Eucomus|Sunflower", bunch: "5" }
+  - { item: "Calendula", bunch: "7" }
+  - { item: "Strawflower", bunch: "8" }
+  - { item: "Kangaroo Paws", bunch: "6" }
+  - { item: "Limonium Hybrid", bunch: "6+" }
+  - { item: "Veronica", bunch: "12" }
+  - { item: "Grass, (Bunnytail|Explosion)|Mint", bunch: "15" }
+  - { item: "Grass, Fountain", bunch: "10+" }
+  - { item: "Lavender, French", bunch: "25" }
+same_as:
+  - { item: "Acacia(,| )(Feather|Knife)", diy: "Acacia - Feather" }
+  - { item: "Alstroemeria$", diy: "Alstromeria" }
+  - { item: "Amaranthus", diy: "Amaranthus" }
+  - { item: "Ammi Majus Chocolate", diy: "Q\\.A\\.L\\. - Chocolate" }
+  - { item: "Anemones", diy: "Anemone" }
+  - { item: "Asclepia$", diy: "Asclepias" }
+  - { item: "Atriplex", diy: "Atriplex" }
+  - { item: "Bells of Ireland", diy: "Bells Of Ireland" }
+  - { item: "Boxwood", diy: "Boxwood" }
+  - { item: "Bupleurum", diy: "Buplerum" }
+  - { item: "Calla Mini", diy: "Callas - Mini" }
+  - { item: "Callas Large", diy: "Callas - Tall" }
+  - { item: "Celosia Feather", diy: "Celosia - (Feather|All)" }
+  - { item: "Cornflower", diy: "Cornflower" }
+  - { item: "Cosmos", diy: "Cosmos" }
+  - { item: "Craspedia", diy: "Crespedia" }
+  - { item: "Crocosmia", diy: "Crocosmia( Red.*)?$" }
+  - { item: "Curly Willow Tips", diy: "Curly Willow - Tips" }
+  - { item: "Curly Willow,", diy: "Curly Willow - Tall" }
+  - { item: "Dahlias", diy: "Dahlias" }
+  - { item: "Delphinium Bella", diy: "Belladonna" }
+  - { item: "Delphinium Hybrid", diy: "Hybrid Delphinium" }
+  - { item: "Dianthus Green Trick", diy: "Green trick" }
+  - { item: "Dianthus Gipsy", diy: "Dianthus" }
+  - { item: "Dusty Miller", diy: "Dusty Miller" }
+  - { item: "Eremurus", diy: "Eremurus" }
+  - { item: "Eriostemon", diy: "Eriostomen" }
+  - { item: "Eryngium", diy: "Eryngium" }
+  - { item: "Eucalyptus, Baby Blue", diy: "Euc Baby" }
+  - { item: "Eucalyptus, Parvifolia", diy: "Euc Parvifolia" }
+  - { item: "Eucalyptus, Seeded", diy: "Euc Seeded" }
+  - { item: "Eucalyptus, Silver Dollar", diy: "Euc Silver Dollar" }
+  - { item: "Eucomus", diy: "Eucomis" }
+  - { item: "Euonymus", diy: "Euonymus" }
+  - { item: "Fern, Sword", diy: "Sword Fern" }
+  - { item: "Feverfew", diy: "Fever Few" }
+  - { item: "Foxglove", diy: "Foxglove" }
+  - { item: "Freesia", diy: "Freesia" }
+  - { item: "Gardenia", diy: "Gardenias" }
+  - { item: "Geum", diy: "Geum" }
+  - { item: "Gomphrena", diy: "Gomphrena" }
+  - { item: "Grass, Broomcorn", diy: "Broomcorn" }
+  - { item: "Grass, Bunnytail", diy: "Bunnytail" }
+  - { item: "Grass, Explosion", diy: "Explotion Grass" }
+  - { item: "Grass, Fountain", diy: "Fountain Grass" }
+  - { item: "Grass, Oats?$", diy: "Fountain Grass & Oat" }
+  - { item: "Grass, Wheat", diy: "Wheat" }
+  - { item: "Grevillea", diy: "Grevellia" }
+  - { item: "Gypsophila", diy: "Babies Breath" }
+  - { item: "Heather", diy: "Heather" }
+  - { item: "Helleborus", diy: "Helleborus" }
+  - { item: "Herb - Geranium", diy: "Candy Geranium" }
+  - { item: "Hydrangea", diy: "Hydrangea - Local" }
+  - { item: "Iris", diy: "Iris" }
+  - { item: "Jasmine Bl|Jasmine Bu", diy: "Jasmine$" }
+  - { item: "Jasmine Vine", diy: "Jasmine - Greenery" }
+  - { item: "Kale", diy: "Kale" }
+  - { item: "Kangaroo Paws", diy: "Kangaroo Paw" }
+  - { item: "Larkspur", diy: "Larkspur" }
+  - { item: "Lavender, French", diy: "Lavender - Fresh" }
+  - { item: "Lepidium", diy: "Pennycress" }
+  - { item: "Leucadendron, Safari", diy: "Safari Sunset" }
+  - { item: "Lily Asiatics", diy: "Lilies - Asiatic" }
+  - { item: "Limonium Hybrid", diy: "Misty - Local" }
+  - { item: "Lisianthus", diy: "Lisianthus" }
+  - { item: "Magnolia$", diy: "Magnolia" }
+  - { item: "Marigold,? French", diy: "Marigolds - French" }
+  - { item: "Marigold,? Orange", diy: "Marigolds$" }
+  - { item: "Millet", diy: "Millet" }
+  - { item: "Mint", diy: "Mint" }
+  - { item: "Myrtle$", diy: "Myrtle$" }
+  - { item: "Myrtle, Mini", diy: "Myrtle - Mini" }
+  - { item: "Nigella", diy: "Nigella( \\(sale\\))?$" }
+  - { item: "Olive$", diy: "Olive" }
+  - { item: "Orlaya", diy: "Orlaya" }
+  - { item: "Ornithogalum", diy: "Star Of Bethlahem" }
+  - { item: "Paper Daisy", diy: "Paper Daisies" }
+  - { item: "Phlox", diy: "Phlox" }
+  - { item: "Pincushion", diy: "Protea - Pincushion" }
+  - { item: "Pittosporum", diy: "Pitt Varigated" }
+  - { item: "Pods - Crocosmia", diy: "Crocosmia +Pods" }
+  - { item: "Pods - Echinacea", diy: "Echinacea.*Pods" }
+  - { item: "Pods, Nigella", diy: "Nigella Pods" }
+  - { item: "Pods, Scabiosa", diy: "Scabiosa Pods" }
+  - { item: "Popp(y|ies)", diy: "Poppies" }
+  - { item: "Protea, Pink Ice", diy: "Protea - Pink Ice" }
+  - { item: "Pussy Willow", diy: "Pussy Willow" }
+  - { item: "Queen Anne", diy: "Queen Anns Lace" }
+  - { item: "Ranunculus$", diy: "Ranunculus - (Local|Import)" }
+  - { item: "Ranunculus Butterfly", diy: "Ranunculus - Butterfly" }
+  - { item: "Riceflower", diy: "Riceflower" }
+  - { item: "Rosemary", diy: "Rosemary" }
+  - { item: "Rudbeckia", diy: "Rudbeckia" }
+  - { item: "Ruscus Israel", diy: "Ruscus - Israeli$" }
+  - { item: "Safflower", diy: "Safflower" }
+  - { item: "Salal Tips", diy: "Salal - Tips" }
+  - { item: "Scabiosa", diy: "Scabiosa( \\(sale\\))?$" }
+  - { item: "Sedum", diy: "Sedum" }
+  - { item: "Snapdragon", diy: "Snapdragons" }
+  - { item: "Solidago", diy: "Solidago" }
+  - { item: "Statice", diy: "Statice" }
+  - { item: "Stock", diy: "Stock" }
+  - { item: "Strawflower", diy: "Strawflower" }
+  - { item: "Sunflower", diy: "Sunflower" }
+  - { item: "Sweet Peas White", diy: "Sweet Peas" }
+  - { item: "Talinum", diy: "Talinum" }
+  - { item: "Tweedia", diy: "Tweedia" }
+  - { item: "Veronica", diy: "Veronica" }
+  - { item: "Viburnum|Berried - Viburnum", diy: "Viburnum" }
+  - { item: "Waxflower", diy: "Waxflower" }
+  - { item: "Yarrow Cottage", diy: "Yarrow - Cottage" }
+  - { item: "Yarrow Tansy", diy: "Yarrow - Tansy" }

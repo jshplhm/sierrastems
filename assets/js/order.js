@@ -80,7 +80,7 @@
     var label = esc(l.name + (l.variety ? ' ' + l.variety : ''));
     var max = l.qty_available != null ? ' max="' + l.qty_available + '"' : '';
     var meta = isDiy
-      ? [esc(l.unit), SS.money(l.price) + (/^per\s+/i.test(l.unit) ? ' ' + esc(l.unit.toLowerCase()) : ' a bunch'), esc(l.month) + ' prices'].join(' · ')
+      ? [esc(l.unit), SS.money(l.price) + (/^per\s+/i.test(l.unit) ? ' ' + esc(l.unit.toLowerCase()) : (l.unit === '1 stem' ? ' a stem' : ' a bunch')), esc(l.month) + ' prices'].join(' · ')
       : [esc(l.color), esc(l.stem_length), esc(l.unit)].filter(Boolean).join(' · ') + ' · ' + SS.money(l.price) + ' each' + (l.month ? ' · ' + esc(l.month) + ' prices' : '');
     var source = isDiy ? '' : '<p class="line-source">' + [esc(l.farm), esc(l.region)].filter(Boolean).join(', ') +
       (l.nevada_county ? ' <span class="badge">Nevada County grown</span>' : '') + '</p>';

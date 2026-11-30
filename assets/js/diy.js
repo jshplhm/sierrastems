@@ -12,6 +12,7 @@
   var chipsEl = form.querySelector('[data-category-chips]');
   var countEl = document.querySelector('[data-count]');
   var emptyEl = document.querySelector('[data-empty]');
+  var noteEl = document.querySelector('[data-guide-note]');
   var bar = document.querySelector('[data-order-bar]');
   var MONTH_KEY = 'ss-diy-month';
   var items = [], byId = {}, state = { q: '', group: '' }, current = null;
@@ -113,6 +114,7 @@
       items.forEach(function (i) { byId[i.id] = i; });
       buildChips();
       if (!items.length) {
+        noteEl.hidden = true;
         list.innerHTML = '';
         countEl.textContent = '';
         emptyEl.innerHTML = (data.error ? 'The ' + esc(month) + ' list did not load. Refresh to try again, or ' : 'The ' + esc(month) + ' list is not posted yet. ') + '<a href="' + esc(SS.config.orderUrl.replace(/order\/$/, 'contact/')) + '">' + (data.error ? 'contact us' : 'Contact us') + '</a> for ' + esc(month) + ' prices, or pick another month.';
@@ -120,6 +122,8 @@
         return;
       }
       emptyEl.hidden = true;
+      noteEl.textContent = data.lastYear ? 'Some flowers show last year\'s ' + month + ' prices. Slight fluctuations may occur, and we confirm availability and price when the latest prices are available from our grower partners.' : '';
+      noteEl.hidden = !data.lastYear;
       render();
     });
   }
