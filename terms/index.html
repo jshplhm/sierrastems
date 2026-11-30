@@ -28,7 +28,7 @@ body_class: page-terms
     <dl class="def">
       <div><dt>Prices</dt><dd>Per bunch, from the price guide for your wedding month. Stems per bunch are listed with each flower.</dd></div>
       <div><dt>Order minimum</dt><dd>{% include money.html n=t.diy_minimum %} in flowers.</dd></div>
-      <div><dt>Transportation</dt><dd>${{ t.diy_transport_fee }} per order.</dd></div>
+      <div><dt>Transportation surcharge</dt><dd>${{ t.diy_transport_fee }} per order.</dd></div>
       <div><dt>Labor and packaging</dt><dd>{{ t.diy_labor_pct }}% of the flower total.</dd></div>
       {%- for f in site.data.fulfillment_diy %}
       <div><dt>{{ f.label }}</dt><dd><strong>{% if f.fee == 0 %}Free{% elsif f.fee %}${{ f.fee }}{% if f.fee_suffix %} {{ f.fee_suffix }}{% endif %}{% else %}{{ f.fee_label }}{% endif %}</strong>{% if f.detail %}. {{ f.detail }}{% endif %}</dd></div>

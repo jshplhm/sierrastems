@@ -139,7 +139,7 @@ function sendEmail_(o) {
     (rows || '<tr><td colspan="4" style="padding:8px 0">No stems listed. See notes.</td></tr>') +
     '<tr>' + td_('') + td_('Flowers') + td_('') + td_(money(o.subtotal), true) + '</tr>' +
     (o.labor ? '<tr>' + td_('') + td_('Labor and packaging') + td_('') + td_(money(o.labor), true) + '</tr>' : '') +
-    (o.transport ? '<tr>' + td_('') + td_('Transportation') + td_('') + td_(money(o.transport), true) + '</tr>' : '') +
+    (o.transport ? '<tr>' + td_('') + td_('Transportation surcharge') + td_('') + td_(money(o.transport), true) + '</tr>' : '') +
     '<tr>' + td_('') + td_('<b>Estimated total</b>') + td_('') + td_('<b>' + money(o.total) + '</b>', true) + '</tr>' +
     '</table>' +
     (o.notes ? '<h3 style="font-size:14px;margin:20px 0 4px">Notes</h3><p style="white-space:pre-wrap;margin:0">' + esc_(o.notes) + '</p>' : '') +
@@ -150,7 +150,7 @@ function sendEmail_(o) {
     '\nFulfillment: ' + o.fulfillment + ' (' + money(o.fee) + ')\n\n' +
     o.items.map(function (i) { return i.qty + ' x ' + i.name + ' ' + i.variety + ' (' + i.unit + ') ' + money(i.line_total); }).join('\n') +
     '\n\nFlowers: ' + money(o.subtotal) + (o.labor ? '\nLabor and packaging: ' + money(o.labor) : '') +
-    (o.transport ? '\nTransportation: ' + money(o.transport) : '') + '\nEstimated total: ' + money(o.total) +
+    (o.transport ? '\nTransportation surcharge: ' + money(o.transport) : '') + '\nEstimated total: ' + money(o.total) +
     (o.below_minimum ? '\nBELOW ORDER MINIMUM' : '') +
     '\n\nNotes: ' + o.notes;
 
