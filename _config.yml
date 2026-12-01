@@ -43,7 +43,7 @@ diy_csv_urls: {}
 
 # Google Apps Script web app URL that receives orders (see README, "Orders").
 # Leave empty and the order page offers an email fallback instead.
-order_endpoint: ""
+order_endpoint: "https://script.google.com/macros/s/AKfycbxQLIrEfKXMsq5m05iwRmxThWmJp_BagO2fYSz6gky9tY2fbyhKjIfo-8VQP_KY_mNl/exec"
 
 # ---- Business details ------------------------------------------------------
 business:
