@@ -124,9 +124,12 @@
     if (isDiy && t.subtotal > 0) {
       labor = round2(t.subtotal * (Number(C.diy.laborPct) || 0) / 100);
       transport = Number(C.diy.transport) || 0;
+    } else if (!isDiy && t.subtotal > 0) {
+      transport = Number(C.freight) || 0;
     }
     root.querySelector('[data-row-labor]').hidden = !isDiy;
-    root.querySelector('[data-row-transport]').hidden = !isDiy;
+    root.querySelector('[data-row-transport]').hidden = !isDiy && !(Number(C.freight) > 0);
+    root.querySelector('[data-transport-label]').textContent = isDiy ? 'Transportation surcharge' : 'Freight and shipping';
     root.querySelector('[data-labor]').textContent = SS.money(labor);
     root.querySelector('[data-transport]').textContent = SS.money(transport);
     root.querySelector('[data-subtotal]').textContent = SS.money(t.subtotal);
@@ -214,7 +217,7 @@
     var body = (isDiy ? 'DIY wedding order' : 'Florist order') + '\n\nName: ' + p.business + '\nContact: ' + p.contact +
       '\nEmail: ' + p.email + '\nPhone: ' + p.phone + '\nDate: ' + p.need_by + '\nFulfillment: ' + p.fulfillment + '\n\n' +
       p.items.map(function (i) { return i.qty + ' x ' + i.name + (i.variety ? ' ' + i.variety : '') + ' (' + i.unit + ') ' + SS.money(i.line_total); }).join('\n') +
-      '\n\nFlowers: ' + SS.money(p.subtotal) + (isDiy ? '\nLabor and packaging: ' + SS.money(p.labor_fee) + '\nTransportation surcharge: ' + SS.money(p.transport_fee) : '') +
+      '\n\nFlowers: ' + SS.money(p.subtotal) + (isDiy ? '\nLabor and packaging: ' + SS.money(p.labor_fee) + '\nTransportation surcharge: ' + SS.money(p.transport_fee) : (p.transport_fee ? '\nFreight and shipping: ' + SS.money(p.transport_fee) : '')) +
       '\nEstimated total: ' + SS.money(p.estimated_total) + '\n\nNotes: ' + p.notes;
     return 'mailto:' + encodeURIComponent(C.email || '') + '?subject=' + encodeURIComponent((isDiy ? 'DIY order: ' : 'Florist order: ') + p.business) + '&body=' + encodeURIComponent(body);
   }
