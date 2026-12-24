@@ -63,7 +63,7 @@ business:
 
 # ---- Terms (shown on Terms, Order, and the home page) ----------------------
 terms:
-  florist_minimum: 500         # florists: every order
+  florist_minimum: 100         # florists: every order
   diy_minimum: 500             # DIY weddings
   diy_transport_fee: 50
   diy_florist_multiple: 3      # florist-list flowers on the DIY list: florist price times this
