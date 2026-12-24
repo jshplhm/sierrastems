@@ -1,67 +1,62 @@
-# Saved copy of Brittany's florist list (Week of 11/30 tab). The site shows this only if the live sheet cannot be reached.
+# Saved copy of Brittany's florist list (Week of 12/28 tab). The site shows this only if the live sheet cannot be reached.
 - {"name": "Alstroemeria", "variety": "", "unit": "Bunch", "price": 10.5, "region": "Monterey County", "active": true}
 - {"name": "Alstroemeria, Green Planet", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
 - {"name": "Amaranthus", "variety": "Limited grower availability", "unit": "Bunch", "price": 15.5, "region": "Monterey County", "active": true}
 - {"name": "Ammi Majus Chocolate", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
-- {"name": "Asclepia", "variety": "", "unit": "Bunch", "price": 12.5, "region": "Monterey County", "active": true}
+- {"name": "Asclepia", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.5, "region": "Monterey County", "active": true}
+- {"name": "Calendula", "variety": "Limited grower availability", "unit": "Bunch", "price": 10.5, "region": "Monterey County", "active": true}
 - {"name": "Calla Mini, White & Flame", "variety": "", "unit": "Bunch", "price": 4.5, "region": "Monterey County", "active": true}
-- {"name": "Dianthus Gipsy", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
+- {"name": "Dianthus Green Trick", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
+- {"name": "Eriostemon", "variety": "Limited grower availability", "unit": "Bunch", "price": 16.5, "region": "Monterey County", "active": true}
+- {"name": "Foxglove Peach (14\")", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
 - {"name": "Gomphrena", "variety": "", "unit": "Bunch", "price": 12.5, "region": "Monterey County", "active": true}
+- {"name": "Heather Melanthra", "variety": "", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
 - {"name": "Kale, Large", "variety": "", "unit": "Bunch", "price": 4.0, "region": "Monterey County", "active": true}
-- {"name": "Lepidium / Penny Cress", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
-- {"name": "Limonium Hybrid", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
-- {"name": "Lisianthus", "variety": "Limited grower availability", "unit": "Bunch", "price": 28.0, "region": "Monterey County", "active": true}
+- {"name": "Narcissus Paperwhites", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
 - {"name": "Orlaya", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
-- {"name": "Pods, Okra", "variety": "", "unit": "Bunch", "price": 15.0, "region": "Monterey County", "active": true}
 - {"name": "Pods, Pincushion", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
-- {"name": "Pods, Scabiosa", "variety": "Limited grower availability", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
 - {"name": "Poppies Icelandic", "variety": "", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
+- {"name": "Riceflower Pink", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
 - {"name": "Scabiosa Caucasica", "variety": "Limited grower availability", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
 - {"name": "Strawflower", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
-- {"name": "Tweedia", "variety": "", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
-- {"name": "Veronica", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
 - {"name": "Saxicola", "variety": "", "unit": "Bunch", "price": 10.5, "region": "Monterey County", "active": true}
 - {"name": "Acacia Feather Green & Purple", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
 - {"name": "Acacia, Knife Mini", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
-- {"name": "Berried - Chinese Pistachio Berry & Foliage", "variety": "", "unit": "Bunch", "price": 19.0, "region": "Monterey County", "active": true}
 - {"name": "Berried - Dates Orange", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
 - {"name": "Berried - Pepperberry Red", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
-- {"name": "Berried - Privet (showing some color)", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
+- {"name": "Berried - Privet (showing some color)", "variety": "Limited grower availability", "unit": "Bunch", "price": 15.0, "region": "Monterey County", "active": true}
 - {"name": "Boxwood", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
 - {"name": "Curly Willow Tips", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
 - {"name": "Curly Willow, Green", "variety": "", "unit": "Bunch", "price": 15.0, "region": "Monterey County", "active": true}
 - {"name": "Dusty Miller", "variety": "", "unit": "Bunch", "price": 9.5, "region": "Monterey County", "active": true}
 - {"name": "Eucalyptus, Baby Blue", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
-- {"name": "Eucalyptus, Parvifolia", "variety": "Limited grower availability", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
-- {"name": "Eucalyptus, Seeded", "variety": "Limited grower availability", "unit": "Bunch", "price": 14.0, "region": "Monterey County", "active": true}
-- {"name": "Eucalyptus, Silver Dollar", "variety": "Limited grower availability", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
+- {"name": "Eucalyptus, Parvifolia", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
+- {"name": "Eucalyptus, Seeded", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
+- {"name": "Eucalyptus, Silver Dollar", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
 - {"name": "Eucalyptus, Willow", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
 - {"name": "Euonymus", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
 - {"name": "Genestra Foliage", "variety": "", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
-- {"name": "Grass, Broomcorn", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
 - {"name": "Grass, Oat & Wheat", "variety": "Limited grower availability", "unit": "Bunch", "price": 12.5, "region": "Monterey County", "active": true}
 - {"name": "Grass, Pampas Dry", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
-- {"name": "Grass, Pampas Fresh", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
-- {"name": "Grass, Restio", "variety": "Limited grower availability", "unit": "Bunch", "price": 12.5, "region": "Monterey County", "active": true}
-- {"name": "Grass, Sorghum", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
+- {"name": "Grass, Restio", "variety": "", "unit": "Bunch", "price": 10.5, "region": "Monterey County", "active": true}
+- {"name": "Grevillea", "variety": "Limited grower availability", "unit": "Bunch", "price": 16.0, "region": "Monterey County", "active": true}
 - {"name": "Herb - Geranium Green, Chocolate", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
-- {"name": "Holly Green, Variegated - No Berries", "variety": "", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
+- {"name": "Holly Green, Variegated - No Berries", "variety": "Limited grower availability", "unit": "Bunch", "price": 15.0, "region": "Monterey County", "active": true}
 - {"name": "Honey Bracelet", "variety": "", "unit": "Bunch", "price": 9.0, "region": "Monterey County", "active": true}
 - {"name": "Ivy Bush Green", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
-- {"name": "Ivy Cut Green, Variegated", "variety": "", "unit": "Bunch", "price": 11.5, "region": "Monterey County", "active": true}
 - {"name": "Kiwi Vine", "variety": "", "unit": "Bunch", "price": 16.5, "region": "Monterey County", "active": true}
 - {"name": "Lavender, Dry English", "variety": "", "unit": "Bunch", "price": 22.5, "region": "Monterey County", "active": true}
 - {"name": "Lavender, French/English", "variety": "Limited grower availability", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
 - {"name": "Leptospermum Foliage", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
 - {"name": "Leucadendron, Jubilee / Rising Sun", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
 - {"name": "Leucadendron, Safari Sunset", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
-- {"name": "Liquid Amber", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
-- {"name": "Luma", "variety": "", "unit": "Bunch", "price": 13.0, "region": "Monterey County", "active": true}
+- {"name": "Luma", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
 - {"name": "Luma (Goliath, 48-52\")", "variety": "", "unit": "Bunch", "price": 16.0, "region": "Monterey County", "active": true}
 - {"name": "Magnolia", "variety": "", "unit": "Bunch", "price": 17.0, "region": "Monterey County", "active": true}
 - {"name": "Magnolia Tips", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
 - {"name": "Mint", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
 - {"name": "Myrtle", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
+- {"name": "Myrtle Berried", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
 - {"name": "Myrtle, Mini", "variety": "", "unit": "Bunch", "price": 10.0, "region": "Monterey County", "active": true}
 - {"name": "Olive", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
 - {"name": "Olive Branches (Goliath, 48-52\")", "variety": "", "unit": "Bunch", "price": 16.0, "region": "Monterey County", "active": true}
@@ -72,12 +67,11 @@
 - {"name": "Rosemary", "variety": "", "unit": "Bunch", "price": 8.5, "region": "Monterey County", "active": true}
 - {"name": "Ruscus Israel", "variety": "", "unit": "Bunch", "price": 10.5, "region": "Monterey County", "active": true}
 - {"name": "Salal Tips", "variety": "", "unit": "Bunch", "price": 11.5, "region": "Monterey County", "active": true}
+- {"name": "Smilax", "variety": "Limited grower availability", "unit": "Bunch", "price": 15.5, "region": "Monterey County", "active": true}
 - {"name": "Sumac", "variety": "", "unit": "Bunch", "price": 18.5, "region": "Monterey County", "active": true}
 - {"name": "Wooly Bush", "variety": "", "unit": "Bunch", "price": 11.0, "region": "Monterey County", "active": true}
-- {"name": "Xmas Greens, Cedar Blue Atlas", "variety": "", "unit": "Bunch", "price": 19.0, "region": "Monterey County", "active": true}
 - {"name": "Xmas Greens, Cedar Incense", "variety": "", "unit": "Bunch", "price": 19.0, "region": "Monterey County", "active": true}
 - {"name": "Xmas Greens, Deodora", "variety": "", "unit": "Bunch", "price": 19.0, "region": "Monterey County", "active": true}
-- {"name": "Xmas Greens Mistletoe", "variety": "Pre-order 24 hours", "unit": "Bunch", "price": 12.5, "region": "Monterey County", "active": true}
 - {"name": "Xmas Greens, Monterey Cypress", "variety": "", "unit": "Bunch", "price": 20.0, "region": "Monterey County", "active": true}
 - {"name": "Xmas Greens, Pine Juniper", "variety": "", "unit": "Bunch", "price": 20.0, "region": "Monterey County", "active": true}
 - {"name": "Xmas Greens, Pine Ponderosa", "variety": "", "unit": "Bunch", "price": 12.0, "region": "Monterey County", "active": true}
