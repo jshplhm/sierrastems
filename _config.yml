@@ -64,7 +64,7 @@ business:
 # ---- Terms (shown on Terms, Order, and the home page) ----------------------
 terms:
   florist_minimum: 100         # florists: every order
-  florist_freight_fee: 25      # florists: freight and shipping, per order
+  florist_freight_fee: 35      # florists: freight and shipping, per order
   diy_minimum: 500             # DIY weddings
   diy_transport_fee: 50
   diy_florist_multiple: 3      # florist-list flowers on the DIY list: florist price times this
