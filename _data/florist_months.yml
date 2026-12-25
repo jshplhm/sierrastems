@@ -1,7 +1,7 @@
 # Monthly tabs in Brittany's florist sheet (florist_sheet_id in _config.yml), shown in the list menu after This week.
 # gid is the number after gid= in the tab's link. assets/data/florist/<Month>.csv is a saved copy used if the live read fails
 # (or assets/data/florist/<file>.csv when file is set). With no gid the saved file IS the list; note replaces the "Last year's" line.
-- { month: "Valentine's Day", file: valentines-day-2027, note: "2027 Valentine's Day prices. Items noted as last year's price are waiting on this year's price from our growers. Availability changes with the weather, and we confirm availability and price when you order." }
+- { month: "Valentine's Day", file: valentines-day-2027, note: "2027 Valentine's Day prices. Availability changes with the weather, and we confirm availability and price when you order." }
 - { month: "Mother's Day", gid: "1903248299", file: mothers-day }
 - { month: January, gid: "1227975040" }
 - { month: February, gid: "1387492862" }
